@@ -1,0 +1,20 @@
+{
+  "name": "teamix",
+  "displayName": "Teamix",
+  "version": "1.0.0",
+  "description": "Connect Claude to Teamix, the sports club app. See upcoming trainings and matches, reply for yourself or your child, report absences, create and update events as a coach, and read or post in team chats through remote MCP.",
+  "author": {
+    "name": "Teamix",
+    "email": "info@teamix.cz",
+    "url": "https://getteamix.com"
+  },
+  "homepage": "https://getteamix.com/mcp",
+  "repository": "https://github.com/lukas-vit/teamix-claude-plugin",
+  "license": "MIT",
+  "documentationUrl": "https://getteamix.com/mcp",
+  "supportUrl": "https://getteamix.com/mcp",
+  "privacyPolicyUrl": "https://getteamix.com/privacy",
+  "termsOfServiceUrl": "https://getteamix.com/terms",
+  "icon": "./assets/icon.png",
+  "keywords": ["sports", "clubs", "teams", "events", "attendance", "coach", "mcp"]
+}
