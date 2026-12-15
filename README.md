@@ -10,7 +10,7 @@ Docs: [https://getteamix.com/mcp](https://getteamix.com/mcp)
 
 After you sign in with OAuth, Claude acts as you, with exactly your permissions in Teamix. See upcoming trainings, matches and tournaments, reply for yourself or your child, report absences, check attendance and dues, and read or post in team chats. Coaches can create, update and cancel events and nudge players who haven't replied.
 
-On the sign-in screen you choose **Allow** or **Read only**. Sending messages needs an extra tick.
+On the sign-in screen you choose what Claude may change. Sending messages stays off unless you tick it.
 
 ## Install
 
