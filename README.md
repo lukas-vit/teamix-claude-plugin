@@ -1,8 +1,8 @@
 # Teamix plugin for Claude
 
-Plugin packaging for [Teamix](https://getteamix.com), the sports club app. It connects Claude to the hosted Teamix MCP server at `https://teamix.cz/api/mcp` and adds a `get-started` skill that explains the core workflow.
+Plugin packaging for [Teamix](https://getteamix.com), the sports club app. It connects Claude to the hosted Teamix MCP server and adds a `get-started` skill that explains the core workflow.
 
-This repository holds connector packaging only (manifest, MCP config, skill and assets). The Teamix application itself is proprietary.
+This repository holds the plugin packaging only. The Teamix application itself is proprietary.
 
 Docs: [https://getteamix.com/mcp](https://getteamix.com/mcp)
 
@@ -12,15 +12,9 @@ After you sign in with OAuth, Claude acts as you, with exactly your permissions 
 
 On the sign-in screen you choose what Claude may change. Sending messages stays off unless you tick it.
 
-## Install
+## Connect
 
-Install **Teamix** from the Claude plugin directory, then complete OAuth when Claude asks you to connect.
-
-To add the server by hand in Claude Code:
-
-```bash
-claude mcp add --transport http teamix https://teamix.cz/api/mcp
-```
+Add **Teamix** from the Claude directory, then sign in when Claude asks you to connect.
 
 ## Try it
 

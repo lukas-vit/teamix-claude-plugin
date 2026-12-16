@@ -1,7 +1,7 @@
 {
   "name": "teamix",
   "displayName": "Teamix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Claude to Teamix, the sports club app. See upcoming trainings and matches, reply for yourself or your child, report absences, create and update events as a coach, and read or post in team chats through remote MCP.",
   "author": {
     "name": "Teamix",
